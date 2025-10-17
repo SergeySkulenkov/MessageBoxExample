@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/icons/warning.png</file>
+        <file>resources/icons/cpp.png</file>
+    </qresource>
+</RCC>
